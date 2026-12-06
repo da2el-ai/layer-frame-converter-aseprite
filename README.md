@@ -1,5 +1,8 @@
 # Layer Frame Converter for Aseprite
 
+<img src="./image/screen.png" alt="">
+
+
 English | [日本語](README_ja.md)
 
 An Aseprite script that converts layers to frames, and frames to layers.

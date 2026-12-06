@@ -1,5 +1,8 @@
 # Layer Frame Converter for Aseprite
 
+<img src="./image/screen.png" alt="">
+
+
 [English](README.md) | 日本語
 
 レイヤーとフレームを相互に変換する Aseprite 用のスクリプトです。
